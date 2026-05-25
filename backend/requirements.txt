@@ -1,0 +1,15 @@
+Flask>=3.1.2
+flask-cors>=6.0.2
+SQLAlchemy>=2.0.46
+
+# Python 3.10-compatible ML stack (validated with this repository's .h5 models).
+tensorflow>=2.20.0
+keras>=3.12.1
+numpy>=1.26.4
+h5py>=3.15.1
+protobuf>=6.33.0
+tensorboard>=2.20.0
+
+opencv-python>=4.10.0.84
+pillow>=10.4.0
+requests>=2.32.5

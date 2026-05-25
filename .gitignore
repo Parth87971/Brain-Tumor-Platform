@@ -1,0 +1,23 @@
+node_modules/
+.npm/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Deep Learning Models (Too large for GitHub 100MB limit)
+backend/Final_Trained_Models/*.keras
+backend/Final_Trained_Models/*.h5
+backend/models/*.h5
+
+# User Uploads
+backend/uploads/
+
+# OS Files
+.DS_Store
+Thumbs.db
